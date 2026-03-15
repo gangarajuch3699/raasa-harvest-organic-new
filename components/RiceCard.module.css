@@ -1,0 +1,188 @@
+/* ── Quantity controls on each size row ── */
+.sizeRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin-bottom: 4px;
+  background: rgba(200,134,10,0.06);
+  border: 1px solid rgba(200,134,10,0.15);
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.sizeRow:hover {
+  background: rgba(200,134,10,0.12);
+}
+
+.sizeRowGreen {
+  background: rgba(58,107,80,0.06);
+  border-color: rgba(58,107,80,0.18);
+}
+
+.sizeRowGreen:hover {
+  background: rgba(58,107,80,0.12);
+}
+
+/* When a size has quantity > 0 */
+.sizeRowActive {
+  background: rgba(200,134,10,0.14);
+  border-color: rgba(200,134,10,0.35);
+}
+
+.sizeRowGreen.sizeRowActive {
+  background: rgba(58,107,80,0.14);
+  border-color: rgba(58,107,80,0.35);
+}
+
+.sizeInfo {}
+
+.sizeLabel {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--td);
+}
+
+.sizeCode {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  color: var(--tl);
+  margin-top: 1px;
+}
+
+.sizeRight {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sizePrice {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--saffron);
+  min-width: 52px;
+  text-align: right;
+}
+
+.sizePriceGreen {
+  color: var(--fern);
+}
+
+/* ── Quantity stepper ── */
+.qtyStepper {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  background: rgba(255,255,255,0.7);
+  border: 1px solid rgba(59,13,13,0.12);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.qtyBtn {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: var(--burg);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+  font-family: 'Jost', sans-serif;
+  line-height: 1;
+}
+
+.qtyBtn:hover {
+  background: var(--saffron);
+  color: #fff;
+}
+
+.qtyBtnGreen:hover {
+  background: var(--fern);
+  color: #fff;
+}
+
+.qtyCount {
+  min-width: 24px;
+  text-align: center;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--td);
+  border-left: 1px solid rgba(59,13,13,0.1);
+  border-right: 1px solid rgba(59,13,13,0.1);
+  padding: 0 2px;
+  line-height: 28px;
+}
+
+/* ── Footer: summary + add to cart ── */
+.cardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 14px;
+  margin-top: 14px;
+  border-top: 1px solid rgba(59,13,13,0.08);
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: opacity 0.25s ease, max-height 0.3s ease, margin-top 0.3s ease, padding-top 0.3s ease;
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.cardFooterVisible {
+  opacity: 1;
+  max-height: 80px;
+  margin-top: 14px;
+  padding-top: 14px;
+}
+
+.selectedSummary {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.72rem;
+  color: var(--tm);
+  letter-spacing: 0.5px;
+}
+
+.selectedCount {
+  font-weight: 600;
+  color: var(--burg);
+  font-size: 0.85rem;
+}
+
+.addBtn {
+  background: var(--burg);
+  color: var(--saff3);
+  border: none;
+  padding: 10px 18px;
+  border-radius: 4px;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(59,13,13,0.15);
+}
+
+.addBtn:hover {
+  background: var(--burg2);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(59,13,13,0.25);
+}
+
+.addBtnGreen {
+  background: var(--forest);
+  color: var(--mint);
+}
+
+.addBtnGreen:hover {
+  background: var(--fern);
+}
